@@ -1,15 +1,15 @@
-# Copyright (C) 2025 Algoritmika Ltd
+# Copyright (C) 2026 Algoritmika Ltd
 # This file is distributed under the GNU General Public License v3.0.
 msgid ""
 msgstr ""
-"Project-Id-Version: Multiple Email Recipients for WooCommerce 2.0.0\n"
+"Project-Id-Version: Multiple Email Recipients for WooCommerce 2.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/email-recipients-for-woocommerce\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2025-05-29T10:13:57+00:00\n"
+"POT-Creation-Date: 2026-12-04T19:28:22+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.11.0\n"
 "X-Domain: email-recipients-for-woocommerce\n"
@@ -39,159 +39,159 @@ msgstr ""
 msgid "https://profiles.wordpress.org/algoritmika/"
 msgstr ""
 
-#: includes/class-alg-wc-email-recipients.php:176
+#: includes/class-alg-wc-email-recipients.php:195
 msgid "Settings"
 msgstr ""
 
-#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:25
+#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:33
 msgid "Forwarding"
 msgstr ""
 
-#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:40
+#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:50
 msgid "Email Forwarding Options"
 msgstr ""
 
-#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:41
+#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:51
 msgid "Forward all WooCommerce emails."
 msgstr ""
 
-#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:46
+#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:56
 msgid "Email forwarding"
 msgstr ""
 
-#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:47
-#: includes/settings/class-alg-wc-email-recipients-settings-general.php:55
+#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:57
+#: includes/settings/class-alg-wc-email-recipients-settings-general.php:65
 msgid "Enable section"
 msgstr ""
 
-#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:57
+#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:67
 msgid "Cc"
 msgstr ""
 
-#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:58
+#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:68
 msgid "Cc (carbon copy) field indicates secondary recipients whose names are visible to one another and to the principal."
 msgstr ""
 
-#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:63
-#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:112
+#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:73
+#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:122
 msgid "Email(s)"
-msgstr ""
-
-#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:64
-#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:113
-#: includes/settings/class-alg-wc-email-recipients-settings-general.php:42
-msgid "Comma separated list of emails."
-msgstr ""
-
-#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:64
-#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:113
-msgid "Ignored if empty."
-msgstr ""
-
-#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:72
-#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:121
-msgid "Order status"
 msgstr ""
 
 #: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:74
 #: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:123
-msgid "If you want to forward only order emails and only with selected statuses, set them here."
+#: includes/settings/class-alg-wc-email-recipients-settings-general.php:52
+msgid "Comma separated list of emails."
 msgstr ""
 
-#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:75
-#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:124
-msgid "Leave empty to forward for all emails and order statuses."
+#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:74
+#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:123
+msgid "Ignored if empty."
+msgstr ""
+
+#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:82
+#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:131
+msgid "Order status"
 msgstr ""
 
 #: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:84
 #: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:133
-msgid "Order downloadable products"
+msgid "If you want to forward only order emails and only with selected statuses, set them here."
 msgstr ""
 
-#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:86
-#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:135
-msgid "If you want to forward only order emails and only with selected downloadable products condition, set it here."
-msgstr ""
-
-#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:87
-#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:136
-msgid "Leave empty to forward all emails."
+#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:85
+#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:134
+msgid "Leave empty to forward for all emails and order statuses."
 msgstr ""
 
 #: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:94
 #: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:143
-msgid "Always forward"
-msgstr ""
-
-#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:95
-#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:144
-msgid "Forward only when all order products are downloadable"
+msgid "Order downloadable products"
 msgstr ""
 
 #: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:96
 #: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:145
-msgid "Forward only when at least one order product is downloadable"
+msgid "If you want to forward only order emails and only with selected downloadable products condition, set it here."
 msgstr ""
 
 #: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:97
 #: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:146
-msgid "Forward only when all order products are not downloadable"
+msgid "Leave empty to forward all emails."
 msgstr ""
 
-#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:98
-#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:147
-msgid "Forward only when at least one order product is not downloadable"
+#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:104
+#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:153
+msgid "Always forward"
+msgstr ""
+
+#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:105
+#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:154
+msgid "Forward only when all order products are downloadable"
 msgstr ""
 
 #: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:106
-msgid "Bcc"
+#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:155
+msgid "Forward only when at least one order product is downloadable"
 msgstr ""
 
 #: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:107
+#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:156
+msgid "Forward only when all order products are not downloadable"
+msgstr ""
+
+#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:108
+#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:157
+msgid "Forward only when at least one order product is not downloadable"
+msgstr ""
+
+#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:116
+msgid "Bcc"
+msgstr ""
+
+#: includes/settings/class-alg-wc-email-recipients-settings-forwarding.php:117
 msgid "Bcc (blind carbon copy) field indicates tertiary recipients whose names are invisible to each other and to the primary and secondary recipients."
 msgstr ""
 
-#: includes/settings/class-alg-wc-email-recipients-settings-general.php:25
+#: includes/settings/class-alg-wc-email-recipients-settings-general.php:33
 msgid "Recipients"
 msgstr ""
 
-#: includes/settings/class-alg-wc-email-recipients-settings-general.php:40
+#: includes/settings/class-alg-wc-email-recipients-settings-general.php:50
 msgid "Email Recipients Options"
 msgstr ""
 
 #. Translators: %s: Placeholder list.
-#: includes/settings/class-alg-wc-email-recipients-settings-general.php:45
+#: includes/settings/class-alg-wc-email-recipients-settings-general.php:55
 msgid "Available placeholders: %s."
 msgstr ""
 
-#: includes/settings/class-alg-wc-email-recipients-settings-general.php:48
+#: includes/settings/class-alg-wc-email-recipients-settings-general.php:58
 msgid "Leave empty for the default WooCommerce value."
 msgstr ""
 
-#: includes/settings/class-alg-wc-email-recipients-settings-general.php:54
+#: includes/settings/class-alg-wc-email-recipients-settings-general.php:64
 msgid "Email recipients"
 msgstr ""
 
-#: includes/settings/class-alg-wc-email-recipients-settings.php:26
+#: includes/settings/class-alg-wc-email-recipients-settings.php:33
 msgid "Email Recipients"
 msgstr ""
 
-#: includes/settings/class-alg-wc-email-recipients-settings.php:69
+#: includes/settings/class-alg-wc-email-recipients-settings.php:82
 msgid "Reset Settings"
 msgstr ""
 
-#: includes/settings/class-alg-wc-email-recipients-settings.php:74
+#: includes/settings/class-alg-wc-email-recipients-settings.php:87
 msgid "Reset section settings"
 msgstr ""
 
-#: includes/settings/class-alg-wc-email-recipients-settings.php:75
+#: includes/settings/class-alg-wc-email-recipients-settings.php:88
 msgid "Reset"
 msgstr ""
 
-#: includes/settings/class-alg-wc-email-recipients-settings.php:76
+#: includes/settings/class-alg-wc-email-recipients-settings.php:89
 msgid "Check the box and save changes to reset."
 msgstr ""
 
-#: includes/settings/class-alg-wc-email-recipients-settings.php:120
+#: includes/settings/class-alg-wc-email-recipients-settings.php:133
 msgid "Your settings have been reset."
 msgstr ""
